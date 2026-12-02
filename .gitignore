@@ -2,3 +2,4 @@ Backup/
 CrashAutoSave*
 *.toe.bak
 
+_build/
